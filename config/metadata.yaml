@@ -18,6 +18,10 @@ identifiers:
   isbn_paperback: "9798272289292"
   isbn_hardcover: "9798274737272"
   # isbn_ebook bleibt bewusst leer, da nicht vergeben
+asin:
+  ebook: "B0FXXNLG18"
+  paperback: "B0FYM4HRZ1"
+  hardcover: "B0G2JQNKG8"
 
 # Verlag
 publisher: "Conscious Path Publishing"
